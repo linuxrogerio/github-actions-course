@@ -34,7 +34,7 @@ jobs:
 
       - name: Print setup deps output
         run: |
-          echo "Installed dependencies: ${{ steps.setup-deps.output }}"
+          echo "Installed dependencies: ${{ steps.setup-deps.output.installed-deps }}"
 
       
       - name: Test
