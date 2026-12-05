@@ -1,10 +1,10 @@
 name: 18 - 1 - Reusable Workflows - Reusable Definition
 on:
   workflow_call:
-  inputs:
-    target-directory:
-      type: string
-      required: true
+    inputs:
+      target-directory:
+        type: string
+        required: true
 
   outputs:
     build-status:
